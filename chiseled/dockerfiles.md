@@ -25,7 +25,7 @@ COPY --from=build /usr/local/bin/node /usr/local/bin/node
 COPY --from=build /usr/lib/x86_64-linux-gnu/libatomic.so.1* /usr/lib/x86_64-linux-gnu/
 
 # Optional: uncomment to add a shell and basic tools.
-# For additional OS packages, see README.md#add-os-packages-and-tools.
+# For additional OS packages, see README.md#how-to-add-os-packages-and-tools.
 # COPY --from=busybox:uclibc /bin/busybox /bin/busybox
 # RUN ["/bin/busybox", "--install", "-s", "/bin"]
 
@@ -53,7 +53,7 @@ FROM mcr.microsoft.com/azure-functions/dotnet-isolated:4-dotnet-isolated11.0-chi
 COPY --from=mcr.microsoft.com/dotnet/aspnet:11.0 /usr/share/dotnet/ /usr/share/dotnet/
 
 # Optional: uncomment to add a shell and basic tools.
-# For additional OS packages, see README.md#add-os-packages-and-tools.
+# For additional OS packages, see README.md#how-to-add-os-packages-and-tools.
 # COPY --from=busybox:uclibc /bin/busybox /bin/busybox
 # RUN ["/bin/busybox", "--install", "-s", "/bin"]
 
@@ -94,7 +94,7 @@ COPY --from=build /usr/lib/x86_64-linux-gnu/libbz2.so.1.0* \
     /usr/lib/x86_64-linux-gnu/
 
 # Optional: uncomment to add a shell and basic tools.
-# For additional OS packages, see README.md#add-os-packages-and-tools.
+# For additional OS packages, see README.md#how-to-add-os-packages-and-tools.
 # COPY --from=busybox:uclibc /bin/busybox /bin/busybox
 # RUN ["/bin/busybox", "--install", "-s", "/bin"]
 
@@ -131,7 +131,7 @@ COPY --from=mcr.microsoft.com/openjdk/jdk:25-ubuntu \
     /usr/lib/jvm/msopenjdk-25-amd64/ /usr/lib/jvm/msopenjdk-25-amd64/
 
 # Optional: uncomment to add a shell and basic tools.
-# For additional OS packages, see README.md#add-os-packages-and-tools.
+# For additional OS packages, see README.md#how-to-add-os-packages-and-tools.
 # COPY --from=busybox:uclibc /bin/busybox /bin/busybox
 # RUN ["/bin/busybox", "--install", "-s", "/bin"]
 
@@ -158,7 +158,7 @@ FROM mcr.microsoft.com/azure-functions/powershell:4-powershell7.6-chiseled
 COPY --from=powershell-dotnet-runtime /usr/share/dotnet /usr/share/dotnet
 
 # Optional: uncomment to add a shell and basic tools.
-# For additional OS packages, see README.md#add-os-packages-and-tools.
+# For additional OS packages, see README.md#how-to-add-os-packages-and-tools.
 # COPY --from=busybox:uclibc /bin/busybox /bin/busybox
 # RUN ["/bin/busybox", "--install", "-s", "/bin"]
 
